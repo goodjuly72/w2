@@ -3,6 +3,7 @@
 
 <html>
 <head>
+<<<<<<< HEAD
     <title>Todo List</title>
 </head>
 <body>
@@ -27,6 +28,48 @@
 <form action="/logout" method="post">
     <button>LOGOUT</button>
 </form>
+=======
+    <title>Title</title>
+</head>
+<body>
+<h1>List Page</h1>
+
+ <%--${list}--%>
+<ul>
+    <c:forEach var="dto" items="${list}">
+        <li>${dto}</li>
+    </c:forEach>
+</ul>
+
+
+<br/>
+
+<ul>
+    <c:forEach var="num" begin="1" end ="4">
+        <li> ${num} </li>
+    </c:forEach>
+
+</ul>
+
+
+<c:if test="${list.size() % 2 == 0}">
+    짝수
+</c:if>
+<c:if test="${list.size() % 2 != 0}">
+    홀수
+</c:if>
+
+
+<c:choose>
+    <c:when test="${list.size() % 2 == 0}">
+        짝수
+    </c:when>
+    <c:otherwise>
+        홀수
+    </c:otherwise>
+
+</c:choose>
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
 
 </body>
 </html>

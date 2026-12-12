@@ -11,17 +11,26 @@ repositories {
 }
 
 ext {
+<<<<<<< HEAD
     junitVersion = '5.11.0'
 }
 
 sourceCompatibility = '8'
 targetCompatibility = '8'
+=======
+    junitVersion = '5.8.1'
+}
+
+sourceCompatibility = '1.8'
+targetCompatibility = '1.8'
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
 
 tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
 }
 
 dependencies {
+<<<<<<< HEAD
     compileOnly('jakarta.servlet:jakarta.servlet-api:6.1.0')
 
 
@@ -31,10 +40,15 @@ dependencies {
     implementation 'org.slf4j:slf4j-api:2.0.17'
     runtimeOnly 'ch.qos.logback:logback-classic:1.5.18'
 
+=======
+   // compileOnly('javax.servlet:javax.servlet-api:4.0.1')
+    compileOnly 'javax.servlet:javax.servlet-api:4.0.1'
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
 
     testImplementation("org.junit.jupiter:junit-jupiter-api:${junitVersion}")
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:${junitVersion}")
 
+<<<<<<< HEAD
     compileOnly group: 'org.projectlombok', name: 'lombok', version: '1.18.22'
     annotationProcessor group: 'org.projectlombok', name: 'lombok', version: '1.18.22'
     testCompileOnly group: 'org.projectlombok', name: 'lombok', version: '1.18.22'
@@ -57,6 +71,11 @@ dependencies {
 
     //p149
     implementation group: 'jstl', name: 'jstl', version: '1.2'
+=======
+
+    implementation group: 'jstl', name: 'jstl', version: '1.2'
+
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
 }
 
 test {

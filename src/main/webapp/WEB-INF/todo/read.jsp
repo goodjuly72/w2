@@ -1,6 +1,7 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
+<<<<<<< HEAD
     <title>Todo Read</title>
 </head>
 <body>
@@ -20,5 +21,14 @@
     <a href="/todo/modify?tno=${dto.tno}">Modify/Remove</a>
     <a href="/todo/list">List</a>
 </div>
+=======
+  <title>Title</title>
+</head>
+<body>
+<div>${dto.tno}</div>
+<div>${dto.title}</div>
+<div>${dto.dueDate}</div>
+<div>${dto.finished}</div>
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
 </body>
 </html>

@@ -4,7 +4,11 @@
   <component name="FrameworkDetectionExcludesConfiguration">
     <file type="web" url="file://$PROJECT_DIR$" />
   </component>
+<<<<<<< HEAD
   <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" project-jdk-name="corretto-17" project-jdk-type="JavaSDK">
+=======
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" project-jdk-name="ms-11" project-jdk-type="JavaSDK">
+>>>>>>> d3cfd20bc32ba0fbefafaf80a1e88d1b80a67bdf
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>
